@@ -28,6 +28,7 @@
 - [Excalidraw](https://excalidraw.com/) - create illustrations with a hand-drawn look and feel
 - [Photopea](https://www.photopea.com/) - edit photos online with ease without downloading software.
 - [Magic Mockups](https://magicmockups.com/) - generate free mockups for use on your websites or portfolios.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Contributing to this list
 - If there are any useful resources not included here, do send a PR.
