@@ -37,3 +37,4 @@
 - Add alternatives to a pre-existing entry using the "Other options: " style, for easy discovery.
 - Please only add **high-quality** items to this list. Quality is subjective, but the ideal additions to this list should not be difficult to use or spam the users.
 - Tools that are free/open-source are preferred. The idea of this list is to provide low-cost yet quality product development tools.
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync (free tier).
