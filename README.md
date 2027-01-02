@@ -1,6 +1,7 @@
 # indie-tools
 
 - [nodesign.dev](http://nodesign.dev) - resources for non-artistic devs
+- [WhiteLabelSaaS](https://whitelabelsaas.io) - curated directory of 90+ white-label SaaS platforms for agencies with wholesale pricing and a free reseller margin calculator
 - [Heroicons](https://heroicons.dev) - free, open-source SVG icons
 - [Icons8](https://icons8.com) - free icons, music, stock photos, vector illustrations.
 - [Fontello](http://fontello.com) - create your own icon sets.
